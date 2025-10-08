@@ -1,6 +1,6 @@
 import java.text.NumberFormat;
 
-public class YearlyMaintenanceCost {
+public class Lab_04_02_YearlyMaintenanceCost {
     public static void main(String[] args) {
         double spring = 120.00;
         double summer = 200.00;

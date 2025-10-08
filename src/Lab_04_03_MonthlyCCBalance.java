@@ -1,6 +1,6 @@
 import java.text.NumberFormat;
 
-public class MonthlyCCBalance {
+public class Lab_04_03_MonthlyCCBalance {
     public static void main(String[] args) {
         double startingBalance = 5000.00;
         double annualRate = 0.17;              // 17% APR

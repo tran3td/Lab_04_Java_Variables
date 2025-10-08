@@ -1,4 +1,4 @@
-public class Main {
+public class Lab_04_Java_Variables {
     public static void main(String[] args) {
         // ----- Part 1: int vars -----
         int intOperandA = 13;
