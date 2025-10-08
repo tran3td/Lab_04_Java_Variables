@@ -1,6 +1,6 @@
 import java.text.NumberFormat;
 
-public class Main {
+public class SalesTax {
     public static void main(String[] args) {
         double price = 79.99;         // item price
         double taxRate = 0.05;        // 5% sales tax
